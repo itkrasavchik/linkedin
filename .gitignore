@@ -28,6 +28,10 @@
 .idea/
 .vscode/
 
+# agent files
+AGENTS.md
+CLAUDE.md
+
 # debug
 npm-debug.log*
 yarn-debug.log*
