@@ -168,6 +168,41 @@ export const candidates: Candidate[] = [
     videoUrl: "https://drive.google.com/u/0/open?usp=forms_web&id=1GL0pjxECVqVisf5G1_Qoc27ItealKG7q",
     appliedAt: "2026-06-09",
   },
+  {
+    id: "9",
+    slug: "vitalii-emelianov",
+    name: "Vitalii Emelianov",
+    email: "vitaliygolang@proton.me",
+    telegram: "@kernelpunik",
+    phone: "+48 732 127 209",
+    location: "Wroclaw, Poland",
+    headline: "Go Backend Engineer · Cloud & Observability",
+    stack: toStack("Go, AWS, GCP, K8s, Grafana, Prometheus, PostgreSQL, Redis"),
+    noticePeriod: "2 weeks",
+    linkedin: null,
+    linkedinNote: "currently blocked :(",
+    cvUrl: "https://drive.google.com/u/0/open?usp=forms_web&id=19QJl9cHyzF9IP-3F0928jvh3ODT1PuQU",
+    videoUrl: "https://drive.google.com/u/0/open?usp=forms_web&id=1IgvpAxi2jlKd10lWYzcVHWczXxO_lBXj",
+    appliedAt: "2026-06-15",
+  },
+  {
+    id: "10",
+    slug: "timur-karimov",
+    name: "Timur Karimov",
+    email: "timur.karimov89@gmail.com",
+    telegram: "harribo777",
+    phone: "+994557464618",
+    location: "Baku, Azerbaijan",
+    headline: "Go + Python Engineer · Distributed Systems & Highload",
+    stack: toStack(
+      "Go+Python, AWS, Terraform, K8s, Distributed Systems, Highload, DBs (Postgres, Mongo, ScyllaDB), Durable workflow orchestration: Temporal"
+    ),
+    noticePeriod: "1 week",
+    linkedin: "https://www.linkedin.com/in/timurkarimov/",
+    cvUrl: "https://drive.google.com/u/0/open?usp=forms_web&id=191MpVBvLrg12PeFp0X_DJ9pTF2MQS5th",
+    videoUrl: "https://drive.google.com/u/0/open?usp=forms_web&id=12Sfy2zxJcvFOZ8PSa2fqpzmbq5XyAiK3",
+    appliedAt: "2026-06-20",
+  },
 ];
 
 export function getCandidate(slug: string): Candidate | undefined {
